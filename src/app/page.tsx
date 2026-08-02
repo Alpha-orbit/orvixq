@@ -1,36 +1,50 @@
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import Features from "./components/Features";
+import Products from "./components/Products";
+import About from "./components/About";
+import Pricing from "./components/Pricing";
+import FAQ from "./components/FAQ";
+import Contact from "./components/Contact";
+import Footer from "./components/Footer";
+import FadeIn from "./components/FadeIn";
+
 export default function Home() {
   return (
-    <main className="min-h-screen bg-black text-white">
-      {/* Navigation */}
-      <nav className="flex items-center justify-between px-10 py-6">
-        <h1 className="text-2xl font-bold text-green-400">
-          ORVIXQ
-        </h1>
+    <>
+      <Navbar />
 
-        <div className="space-x-8">
-          <a href="#">Home</a>
-          <a href="#">Features</a>
-          <a href="#">Pricing</a>
-          <a href="#">Contact</a>
-        </div>
-      </nav>
+      <FadeIn>
+        <Hero />
+      </FadeIn>
 
-      {/* Hero Section */}
-      <section className="flex flex-col items-center justify-center text-center mt-32 px-6">
-        <h2 className="text-6xl font-bold mb-6">
-          Smarter Investing Starts Here
-        </h2>
+      <FadeIn>
+        <Features />
+      </FadeIn>
 
-        <p className="text-xl text-gray-400 max-w-2xl">
-          ORVIXQ is an AI-powered investment platform with advanced
-          charts, stock screening, portfolio tracking, and market
-          intelligence.
-        </p>
+      <FadeIn>
+        <Products />
+      </FadeIn>
 
-        <button className="mt-10 bg-green-500 hover:bg-green-600 px-8 py-4 rounded-xl text-lg font-semibold">
-          Get Started
-        </button>
-      </section>
-    </main>
+      <FadeIn>
+        <About />
+      </FadeIn>
+
+      <FadeIn>
+        <Pricing />
+      </FadeIn>
+
+      <FadeIn>
+        <FAQ />
+      </FadeIn>
+
+      <FadeIn>
+        <Contact />
+      </FadeIn>
+
+      <FadeIn>
+        <Footer />
+      </FadeIn>
+    </>
   );
 }
