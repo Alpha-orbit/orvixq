@@ -1,3 +1,30 @@
+
+# ORVIXQ
+
+### Technology • Data Analytics • Business Intelligence
+
+ORVIXQ is focused on developing innovative digital solutions, analytical tools, and technology-driven platforms.
+
+## Our Focus
+
+- Digital Technology Solutions
+- Data Analytics
+- Business Intelligence
+- Software Development
+- Research and Innovation
+
+## Official Website
+
+https://orvixq.com
+
+## Connect
+
+- Website: https://orvixq.com
+- GitHub: https://github.com/Alpha-orbit
+
+---
+
+© 2026 ORVIXQ. All rights reserved.
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
